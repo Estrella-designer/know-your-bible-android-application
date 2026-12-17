@@ -17,7 +17,7 @@ I created Know Your Bible to make Bible learning more interactive and approachab
 - Android Studio
 - Firebase Realtime Database
 
-**Development and recovery**
+**Development and recovery** <br>
 I explored several platforms before developing the native Android app in Android Studio. I designed visual assets, worked on the interface, and collaborated with Ada on the question bank.
 <br>
 
