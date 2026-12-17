@@ -7,6 +7,6 @@ The original Android Studio project was lost when the memory of my father's comp
 - Android resources under `app/src/main/res/`
 - Android manifest
 
-**Limitations**
+**Limitations** <br>
 This is a source-inspection file, not a verified build. The original Kotlin source, complete Android Studio project, root Gradle configuration, and exact dependency versions were not recovered. Decompiled files may contain reconstruction artefacts.
 
