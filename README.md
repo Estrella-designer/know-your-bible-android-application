@@ -1,1 +1,0 @@
-# know-your-bible-android-application
