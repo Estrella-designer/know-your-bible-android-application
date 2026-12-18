@@ -1,7 +1,9 @@
 **Know Your Bible Android App**
 
 **An Android Bible-quiz app by Iweha Esther Tochi**
-
+<br>
+Firebase Realtime Database by Adachukwu Ezechukwu with Iweha Esther Tochi 
+<br>
 I created Know Your Bible to make Bible learning more interactive and approachable. The idea grew after seeing my siblings use Kahoot for Bible quizzes. I wanted to build an app where users could revise different parts of the Bible through organised quizzes.
 
 **Features**
