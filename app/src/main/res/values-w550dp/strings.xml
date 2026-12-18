@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bible_inspired_author">By: Star</string>
+    <string name="bible_inspired_quote">God commanded that you dominate the earth. So dominate it</string>
+    <string name="bible_inspired_title">Bible-inspired quotes</string>
+    <string name="no_quotes_available">No quotes available at the moment.</string>
+    <string name="quote_not_found">Quote not available.</string>
+</resources>
